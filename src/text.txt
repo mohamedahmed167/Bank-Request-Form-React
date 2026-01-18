@@ -1,0 +1,17 @@
+#include<iostream>
+#include<glad/glad.h>
+#include<GLFW/glfw3.h>
+#include<shader_s.h>
+using namespace std;
+void framebuffer_size_callback(GLFWwindow*window,int hight ,int width)
+{
+    glViewport(0,0,width,height);
+}
+void processESC(GLFWwindow*window){
+    if glfwGetKey(window,)
+}
+
+
+int main(){
+
+}
